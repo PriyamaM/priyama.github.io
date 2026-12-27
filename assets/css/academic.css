@@ -62,24 +62,41 @@ ul { padding-left: 1.25rem; }
 li { margin-bottom: .35rem; }
 img { max-width: 100%; height: auto; }
 [id] { scroll-margin-top: 1rem; }
-.intro { display: flow-root; container-type: inline-size; }
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 12rem);
+  align-items: stretch;
+  gap: 1.6rem;
+}
+.bio { min-width: 0; }
+.bio p:last-child { margin-bottom: 0; }
 .profile {
-  float: right;
-  width: min(21rem, 45%);
-  max-width: 100%;
-  margin: .35rem 0 1rem 1.6rem;
+  position: relative;
+  min-width: 0;
+  margin: 0;
 }
 .profile-photo {
+  position: absolute;
+  inset: 0;
   display: block;
 }
 .profile-photo img {
   display: block;
-  width: 100%;
+  width: auto;
+  height: 100%;
   max-width: 100%;
-  height: auto;
+  margin-left: auto;
+  object-fit: contain;
+  object-position: right top;
 }
-@container (max-width: 37rem) {
-  .profile { float: none; width: min(21rem, 100%); margin: 0 auto 1.5rem; }
+@media (max-width: 44rem) {
+  .intro { grid-template-columns: minmax(0, 1fr) minmax(0, 9rem); gap: 1rem; }
+}
+@media (max-width: 30rem) {
+  .intro { grid-template-columns: 1fr; }
+  .profile { position: static; justify-self: start; }
+  .profile-photo { position: static; }
+  .profile-photo img { width: min(8rem, 100%); height: auto; }
 }
 .papers { padding: 0; list-style: none; }
 .papers > li { margin-bottom: 1.45rem; }
