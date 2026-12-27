@@ -1,6 +1,7 @@
 ---
 layout: academic
-permalink: /
+published: false
+permalink: /legacy-home/
 title: Home
 redirect_from:
   - /about/

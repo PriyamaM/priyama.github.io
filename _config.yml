@@ -60,6 +60,7 @@ include:
   - _pages
 exclude:
   - files
+  - _pages/about.md
   - _pages/economist-quiz.md
   - _pages/fun.md
   - _pages/genealogy.html
@@ -98,6 +99,7 @@ exclude:
   - package.json*
   - Rakefile
   - README
+  - README.md
   - tmp
   - vendor
 keep_files:

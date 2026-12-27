@@ -5,7 +5,7 @@ Jekyll academic website adapted from Michael Challis's MIT-licensed site. The or
 ## Content
 
 - `_config.yml`: name, affiliation, contact details, CV link, and hosting configuration.
-- `_pages/about.md`: biography and home page.
+- `index.html`: biography and home page.
 - `_includes/research.html`: papers, publications, coauthors, links, and abstracts.
 - `_data/navigation.yml`: main navigation.
 - `images/profile.jpg`: profile photo.
