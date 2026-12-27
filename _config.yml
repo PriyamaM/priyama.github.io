@@ -22,7 +22,7 @@ cv_url                   : "https://www.dropbox.com/scl/fi/ujc1c8idtsf51lylyj329
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.jpg"
+  avatar           : "profile-long.jpg"
   name             : "Priyama Majumdar"
   bio              : "Postdoctoral Fellow in Economics"
   location         : "Oxford, UK"

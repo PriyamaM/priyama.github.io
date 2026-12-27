@@ -8,7 +8,7 @@ Jekyll academic website adapted from Michael Challis's MIT-licensed site. The or
 - `index.html`: biography and home page.
 - `_includes/research.html`: papers, publications, coauthors, links, and abstracts.
 - `_data/navigation.yml`: main navigation.
-- `images/profile.jpg`: profile photo.
+- `images/profile-long.jpg`: full portrait.
 - `assets/css/academic.css`: site styling.
 
 ## Local development

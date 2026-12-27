@@ -66,27 +66,18 @@ img { max-width: 100%; height: auto; }
 .intro h1 { font-size: 1.55rem; margin-bottom: .75rem; }
 .profile {
   float: right;
-  width: min-content;
-  min-width: min(13.75rem, 100%);
+  width: min(21rem, 45%);
   max-width: 100%;
   margin: .35rem 0 1rem 1.6rem;
 }
-/* Let the caption size the column, independently of the photo's intrinsic width. */
 .profile-photo {
-  position: relative;
   display: block;
-  contain: inline-size;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  overflow: hidden;
 }
 .profile-photo img {
-  /* Frame Priyama’s portrait within the circular profile image. */
-  position: absolute;
-  width: 170%;
-  max-width: none;
-  left: -5%;
-  top: -58%;
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
 }
 .profile figcaption {
   display: flex;
@@ -101,11 +92,10 @@ img { max-width: 100%; height: auto; }
 .email-label { display: none; }
 .profile-email.compact .email-address { visibility: hidden; }
 .profile-email.compact .email-label { display: block; position: absolute; inset: 0; text-align: center; }
-@container (max-width: 31.5rem) {
-  .profile { float: none; margin: 0 auto 1.5rem; }
+@container (max-width: 37rem) {
+  .profile { float: none; width: min(21rem, 100%); margin: 0 auto 1.5rem; }
 }
 @container (max-width: 17rem) {
-  .profile { min-width: min(11rem, 100%); }
   .profile-email { flex-basis: 100%; text-align: center; }
   .email-address { display: none; }
   .email-label { display: inline; }
