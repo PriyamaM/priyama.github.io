@@ -1,10 +1,10 @@
 main:
   - title: "Research"
     url: /#research
-  - title: "Service"
-    url: /service/
-  - title: "Miscellaneous"
-    url: /fun/
+  - title: "Publications"
+    url: /#publications
+  - title: "Contact"
+    url: /#contact
   - title: "CV"
-    url: /files/Michael_Challis_CV.pdf
+    url: "https://www.dropbox.com/scl/fi/ujc1c8idtsf51lylyj329/Priyama-CV.pdf?rlkey=0remazrw3pn6lo3phczwjjwaw&dl=0"
     new_tab: true

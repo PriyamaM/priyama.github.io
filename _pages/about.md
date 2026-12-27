@@ -10,15 +10,14 @@ redirect_from:
 <div class="intro" markdown="1">
 <figure class="profile">
   <span class="profile-photo">
-    <img src="/images/{{ site.author.avatar }}" alt="{{ site.author.name }}" width="1121" height="1328">
+    <img src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="{{ site.author.name }}" width="1093" height="1456">
   </span>
   <figcaption>
     <a class="profile-email" href="mailto:{{ site.author.email }}" title="Email {{ site.author.email }}">
       <span class="email-address">{{ site.author.email }}</span>
       <span class="email-label">Email</span>
     </a>
-    <a href="/files/Michael_Challis_CV.pdf" target="_blank" rel="noopener noreferrer">CV (PDF)</a>
-    <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+    <a href="{{ site.cv_url | escape_once }}" target="_blank" rel="noopener noreferrer">CV (PDF)</a>
   </figcaption>
 </figure>
 
@@ -37,11 +36,15 @@ redirect_from:
 
 # {{ site.author.bio }}
 
-I am a fourth-year PhD candidate in Economics at the University of Warwick supervised by <a href="https://www.polemarchakis.org/" target="_blank" rel="noopener noreferrer">Herakles M. Polemarchakis</a>
-and <a href="https://sites.google.com/view/daniel-sgroi/home" target="_blank" rel="noopener noreferrer">Daniel Sgroi</a>. I am mainly interested in learning how people make decisions; I study this with observational data, experiments, and theory.
+I am a Postdoctoral Fellow at Princeton University. I am visiting the University of Oxford during the 2026–27 academic year. I received my PhD in Economics from the University of Warwick.
 
-I am a Research Fellow at the <a href="https://warwick.ac.uk/fac/soc/economics/research/centres/creta/" target="_blank" rel="noopener noreferrer">Centre for Research in Economic Theory and its Applications (CRETA)</a>, a Junior Fellow at the <a href="https://warwick.ac.uk/fac/soc/economics/research/centres/cage/about/people/" target="_blank" rel="noopener noreferrer">Centre for Advantage in the Global Economy (CAGE)</a>, and a member of the <a href="https://warwick.ac.uk/fac/soc/economics/research/research-groups/experimental-behavioural-economics/" target="_blank" rel="noopener noreferrer">Experimental and Behavioural Economics Research Group (EBER)</a>.
+I am an applied microeconomist. My research spans (i) political economy, where I study how institutions shape policy choices; (ii) development and culture, where I study how norms and informal institutions shape behavior; and (iii) gender, where I study inequality within households and labor markets. I use experimental and observational methods, drawing on administrative data, text-as-data, and machine-learning tools. My current projects focus on India, Denmark, and the United Kingdom.
 
 </div>
 
 {% include research.html %}
+
+
+<h2 id="contact">Contact</h2>
+<p><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
+<p>I am especially glad to hear from researchers based in low- and middle-income countries.</p>

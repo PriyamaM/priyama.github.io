@@ -81,12 +81,12 @@ img { max-width: 100%; height: auto; }
   overflow: hidden;
 }
 .profile-photo img {
-  /* Match the original crop without scaling a transformed layer. */
+  /* Frame Priyama’s portrait within the circular profile image. */
   position: absolute;
-  width: 190%;
+  width: 170%;
   max-width: none;
-  left: -43.2%;
-  top: -25.59%;
+  left: -5%;
+  top: -58%;
 }
 .profile figcaption {
   display: flex;

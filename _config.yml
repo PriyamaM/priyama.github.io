@@ -7,30 +7,30 @@
 # server process.
 
 # Basic Site Settings
-locale                   : "en-US"
-title                    : "Michael J. Challis"
+locale                   : "en-GB"
+title                    : "Priyama Majumdar"
 title_separator          : "-"
-name                     : &name "Michael J. Challis"
-description              : &description "Michael's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : https://michaelchallis.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
-                                                           # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "michaelchallis/michaelchallis.github.io"
+name                     : &name "Priyama Majumdar"
+description              : &description "Academic website of Priyama Majumdar, applied microeconomist"
+url                      : https://priyamam.github.io
+baseurl                  : "/priyama.github.io"
+repository               : "PriyamaM/priyama.github.io"
+cv_url                   : "https://www.dropbox.com/scl/fi/ujc1c8idtsf51lylyj329/Priyama-CV.pdf?rlkey=0remazrw3pn6lo3phczwjjwaw&dl=0"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "IMG_4196.jpeg"
-  name             : "Michael J. Challis"
-  bio              : "PhD Candidate in Economics"
-  location         : "Coventry"
-  employer         : "University of Warwick"
-  email            : "Michael.Challis@Warwick.ac.uk" 
+  avatar           : "profile.jpg"
+  name             : "Priyama Majumdar"
+  bio              : "Postdoctoral Fellow in Economics"
+  location         : "Oxford, UK"
+  employer         : "Princeton University"
+  email            : "priyama.majumdar@warwick.ac.uk"
 
   # Academic websites
-  googlescholar    : "https://scholar.google.com/citations?user=QVH4CsMAAAAJ&hl=en"
+  googlescholar    :
 
 atom_feed:
   path                   : # blank (default) uses feed.xml
@@ -58,8 +58,21 @@ social:
 include:
   - .htaccess
   - _pages
-  - files
 exclude:
+  - files
+  - _pages/economist-quiz.md
+  - _pages/fun.md
+  - _pages/genealogy.html
+  - _pages/presentation-map.html
+  - _pages/quotes.html
+  - _pages/service.md
+  - _pages/swimming.md
+  - _pages/trampolining.html
+  - images/Swimming_Pictures
+  - images/IMG_0425.jpg
+  - images/IMG_4196.jpeg
+  - images/Michael_Challis_pfp.jpg
+  - images/manifest.json
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
