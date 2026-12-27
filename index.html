@@ -12,27 +12,7 @@ redirect_from:
   <span class="profile-photo">
     <img src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="{{ site.author.name }}" width="1178" height="1690">
   </span>
-  <figcaption>
-    <a class="profile-email" href="mailto:{{ site.author.email }}" title="Email {{ site.author.email }}">
-      <span class="email-address">{{ site.author.email }}</span>
-      <span class="email-label">Email</span>
-    </a>
-    <a href="{{ site.cv_url | escape_once }}" target="_blank" rel="noopener noreferrer">CV (PDF)</a>
-  </figcaption>
 </figure>
-
-<script>
-  // Keep measuring the address even when a large font requires the shorter label.
-  if ('ResizeObserver' in window) {
-    const email = document.querySelector('.profile-email');
-    const address = email.querySelector('.email-address');
-    const observer = new ResizeObserver(() => {
-      email.classList.toggle('compact', address.offsetWidth > email.clientWidth);
-    });
-    observer.observe(email);
-    observer.observe(address);
-  }
-</script>
 
 <p>I am an applied microeconomist working on political economy, development and culture, and gender. I study how political institutions and social norms shape policy choices and behaviour, and how gender inequalities emerge within households and labour markets. I use experimental and observational methods, drawing on administrative data, text-as-data, and machine-learning tools. My current projects focus on India, Denmark, and the United Kingdom.</p>
 

@@ -16,7 +16,7 @@
   }
 }
 body {
-  max-width: 46rem;
+  max-width: 62rem;
   margin: 0 auto;
   padding: 2rem 1.25rem 5rem;
   font: .95rem/1.6 Georgia, "Times New Roman", serif;
@@ -78,26 +78,8 @@ img { max-width: 100%; height: auto; }
   max-width: 100%;
   height: auto;
 }
-.profile figcaption {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: .15rem 1rem;
-  margin-top: .5rem;
-  font-size: .83rem;
-}
-.profile-email { position: relative; white-space: nowrap; overflow: hidden; }
-.email-address { display: inline-block; padding-inline: .5rem; }
-.email-label { display: none; }
-.profile-email.compact .email-address { visibility: hidden; }
-.profile-email.compact .email-label { display: block; position: absolute; inset: 0; text-align: center; }
 @container (max-width: 37rem) {
   .profile { float: none; width: min(21rem, 100%); margin: 0 auto 1.5rem; }
-}
-@container (max-width: 17rem) {
-  .profile-email { flex-basis: 100%; text-align: center; }
-  .email-address { display: none; }
-  .email-label { display: inline; }
 }
 .papers { padding: 0; list-style: none; }
 .papers > li { margin-bottom: 1.45rem; }
