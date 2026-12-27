@@ -19,7 +19,7 @@ body {
   max-width: 46rem;
   margin: 0 auto;
   padding: 2rem 1.25rem 5rem;
-  font: 1.075rem/1.55 Georgia, "Times New Roman", serif;
+  font: .95rem/1.6 Georgia, "Times New Roman", serif;
   background: var(--paper);
   color: var(--ink);
   overflow-wrap: anywhere;
@@ -47,23 +47,22 @@ header {
   padding-bottom: .8rem;
   margin-bottom: 2rem;
 }
-.name { color: inherit; font-size: 1.55rem; }
+.name { color: inherit; font-size: 1.25rem; }
 h1, h2, h3 { font-weight: normal; line-height: 1.25; text-wrap: balance; }
-h1 { font-size: 1.9rem; margin: 0 0 1rem; }
+h1 { font-size: 1.4rem; margin: 0 0 1rem; }
 h2 {
-  font-size: 1.55rem;
+  font-size: 1.2rem;
   margin: 2rem 0 .9rem;
   padding-top: 1rem;
   border-top: 1px solid var(--line);
 }
-h3 { font-size: 1.22rem; margin: 1.4rem 0 .6rem; }
+h3 { font-size: 1.05rem; margin: 1.4rem 0 .6rem; }
 p { margin: 0 0 .85rem; }
 ul { padding-left: 1.25rem; }
 li { margin-bottom: .35rem; }
 img { max-width: 100%; height: auto; }
 [id] { scroll-margin-top: 1rem; }
 .intro { display: flow-root; container-type: inline-size; }
-.intro h1 { font-size: 1.55rem; margin-bottom: .75rem; }
 .profile {
   float: right;
   width: min(21rem, 45%);
@@ -85,7 +84,7 @@ img { max-width: 100%; height: auto; }
   justify-content: center;
   gap: .15rem 1rem;
   margin-top: .5rem;
-  font-size: .875rem;
+  font-size: .83rem;
 }
 .profile-email { position: relative; white-space: nowrap; overflow: hidden; }
 .email-address { display: inline-block; padding-inline: .5rem; }
@@ -102,10 +101,10 @@ img { max-width: 100%; height: auto; }
 }
 .papers { padding: 0; list-style: none; }
 .papers > li { margin-bottom: 1.45rem; }
-.papers h3 { margin: 0 0 .2rem; font-size: 1.13rem; font-weight: bold; }
+.papers h3 { margin: 0 0 .2rem; font-size: 1rem; font-weight: bold; }
 .papers details, .authors, figcaption, footer, .quote-context, .map-legend {
   color: var(--muted);
-  font-size: .96rem;
+  font-size: .88rem;
 }
 .papers ul { margin: .35rem 0; }
 .miscellany li { margin-bottom: .8rem; }
@@ -151,7 +150,7 @@ legend, dt { font-weight: bold; }
 .economist-quiz-submit, .economist-retake { border: 1px solid; padding: .3rem .8rem; margin: .75rem 0; }
 dd { margin: 0 0 .8rem; }
 @media (max-width: 34rem) {
-  body { padding-top: 1.25rem; font-size: 1rem; }
+  body { padding-top: 1.25rem; font-size: .95rem; }
   header { margin-bottom: 1.5rem; }
   nav { gap: .5rem .85rem; }
   .swim-gallery, .genealogy-rotator { grid-template-columns: 1fr; }
